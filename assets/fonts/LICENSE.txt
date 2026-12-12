@@ -1,0 +1,11 @@
+Fonts used on this website
+
+  Cinzel              by The Cinzel Project Authors (Natanael Gama)
+  Cormorant Garamond  by The Cormorant Project Authors (Christian Thalmann)
+  Jost                by The Jost Project Authors (Owen Earl, indestructible type*)
+  Noto Serif Tamil    by Google and the Noto Project Authors
+
+All four fonts are licensed under the SIL Open Font License, Version 1.1.
+The full licence text is available at https://openfontlicense.org
+
+The font files here are unmodified subsets (latin / tamil) in WOFF2 format.

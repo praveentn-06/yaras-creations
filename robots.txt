@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://praveentn-06.github.io/yaras-creations/sitemap.xml
